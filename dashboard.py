@@ -56,11 +56,11 @@ def atualizar_dashboard():
                 st.line_chart(df_plot['latencia_ms'], height=350, color="#ff4b4b")
                 
             else:
-                st.info("Aguardando primeiras leituras do MQTT...")
+                st.info("Aguardando leituras do MQTT")
                 
         except Exception as e:
             st.warning("Atualizando dados...")
     else:
-        st.info("O arquivo CSV ainda não foi criado. Inicie o subscriber para começar.")
+        st.info("Erro")
         
 atualizar_dashboard()
